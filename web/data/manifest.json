@@ -1,60 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T18:17:14+00:00",
+ "generated_at": "2026-12-11T19:33:12+00:00",
  "run": {
-  "run_id": "20261210T162929Z-4468b21f",
+  "run_id": "20261211T174456Z-66710228",
   "git_sha": null,
-  "started_at": "2026-12-10 16:29:30.245572",
-  "finished_at": "2026-12-10 18:15:28.797209"
+  "started_at": "2026-12-11 17:44:57.450783",
+  "finished_at": "2026-12-11 19:30:58.776133"
  },
  "bundle": {
-  "asset": "web-data-20261210T162929Z-4468b21f.jsonl.gz",
-  "url": "https://github.com/modiparv/Deal-Origination/releases/download/data-store/web-data-20261210T162929Z-4468b21f.jsonl.gz",
-  "sha256": "a144172ae9a5caac666ba0543365b3b5d97e9f1a79ecc0ff9ad3ec830a063e33",
-  "bytes": 404408350
+  "asset": "web-data-20261211T174456Z-66710228.jsonl.gz",
+  "url": "https://github.com/modiparv/Deal-Origination/releases/download/data-store/web-data-20261211T174456Z-66710228.jsonl.gz",
+  "sha256": "d6283580ee4ebf9e84e8aecbff2f2101535f436d5464c39751aa2c2c8c033057",
+  "bytes": 408318467
  },
  "buckets": {
   "count": 1000,
   "key": "registration_id[-3:] (non-alphanumerics \u2192 _)"
  },
  "totals": {
-  "companies": 70600,
-  "figures": 3481421,
-  "documents": 211780,
-  "filings": 4736145,
-  "officers": 377397,
-  "beneficial_owners": 118734,
-  "security_interests": 45024,
-  "restatement_events": 26391
+  "companies": 71400,
+  "figures": 3520448,
+  "documents": 214178,
+  "filings": 4768096,
+  "officers": 379437,
+  "beneficial_owners": 119971,
+  "security_interests": 45140,
+  "restatement_events": 26733
  },
  "modes": {
-  "signal": 6565,
-  "financial": 62309,
-  "parse_failed": 1726
+  "signal": 6604,
+  "financial": 63037,
+  "parse_failed": 1759
  },
- "products": 563,
+ "products": 566,
  "coverage_by_status": {
-  "unparseable_format": 137676,
-  "available": 499116,
-  "filed_without_concept": 809394,
-  "parse_failed": 36246,
+  "unparseable_format": 138495,
+  "available": 504851,
+  "filed_without_concept": 818947,
+  "parse_failed": 36939,
   "not_filed": 84
  },
  "parse_failures": {
-  "documents": 1726,
-  "companies": 1726
+  "documents": 1759,
+  "companies": 1759
  },
  "runs": [
-  {
-   "run_id": "20261030T081132Z-c7f49298",
-   "command": "ingest",
-   "started_at": "2026-10-30 08:11:33.023870",
-   "finished_at": "2026-10-30 09:57:03.003830",
-   "exit_status": 0,
-   "ingested": 800,
-   "errors": 0,
-   "figures_new": 39773
-  },
   {
    "run_id": "20261031T080439Z-f609bf18",
    "command": "ingest",
@@ -444,6 +434,16 @@
    "ingested": 800,
    "errors": 0,
    "figures_new": 39650
+  },
+  {
+   "run_id": "20261211T174456Z-66710228",
+   "command": "ingest",
+   "started_at": "2026-12-11 17:44:57.450783",
+   "finished_at": "2026-12-11 19:30:58.776133",
+   "exit_status": 0,
+   "ingested": 800,
+   "errors": 0,
+   "figures_new": 39027
   }
  ]
 }
