@@ -1,0 +1,1972 @@
+{
+ "run_id": "20261229T091212Z-0daa0795",
+ "universe_hits": 2306139,
+ "search_slices": 35,
+ "examined": 875,
+ "ingested": 800,
+ "skipped": {
+  "checkpointed": 90443,
+  "dormant": 75
+ },
+ "notes": {},
+ "counts": {
+  "companies_new": 800,
+  "officers_new": 2110,
+  "beneficial_owners_new": 1333,
+  "filings_new": 32005,
+  "documents_fetched": 2397,
+  "figures_new": 38707,
+  "current_flag_changes": 11548,
+  "restatement_events_new": 331,
+  "coverage_facts": 16800,
+  "security_interests_new": 144,
+  "ownership_statements_new": 54,
+  "officers_updated": 1
+ },
+ "errors": [],
+ "coverage": {
+  "run_id": "20261229T091212Z-0daa0795",
+  "mandate_id": "lmm-gb-buyout",
+  "companies_with_coverage_facts": 800,
+  "screening_modes": {
+   "financial": 715,
+   "signal": 45,
+   "parse_failed": 40
+  },
+  "by_production_software": {
+   "Acorah Software Products - Accounts Production": {
+    "documents": 284,
+    "with_figures": 271,
+    "zero_figure": 13,
+    "quarantined": 0,
+    "figure_yield": 0.954
+   },
+   "Acting Office - Tax and Accounts": {
+    "documents": 32,
+    "with_figures": 32,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2019 6.1.08": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2023 10.1.01": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2023 10.2.03": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2023 10.4.20": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2024 11.1.01": {
+    "documents": 4,
+    "with_figures": 4,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2024 11.1.02": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2024 11.1.03": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2024 11.2.01": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2024 11.2.09": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2025 12.1.01": {
+    "documents": 4,
+    "with_figures": 4,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2025 12.1.02": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2025 12.1.03": {
+    "documents": 5,
+    "with_figures": 5,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2025 12.2.02": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2026 14.1.04": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2026 14.1.18": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2026 14.1.19": {
+    "documents": 4,
+    "with_figures": 4,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BTCSoftware AP Solution 2026 14.2.01": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "BrightAccountsProduction v1.0.0": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "CCH Software": {
+    "documents": 177,
+    "with_figures": 159,
+    "zero_figure": 18,
+    "quarantined": 0,
+    "figure_yield": 0.898
+   },
+   "Capium Accounts Production": {
+    "documents": 69,
+    "with_figures": 69,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Caseware UK (AP4) 2022.0.179": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Caseware UK (AP4) 2023.0.135": {
+    "documents": 10,
+    "with_figures": 10,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Caseware UK (AP4) 2024.0.164": {
+    "documents": 12,
+    "with_figures": 12,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Caseware UK (AP4) 2025.0.111": {
+    "documents": 10,
+    "with_figures": 10,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Comdal Limited - EasyDigitalFiling.com": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Comdal Limited - EasydigitalFiling.com": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Companies House": {
+    "documents": 403,
+    "with_figures": 403,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Company Accounts and Tax Online": {
+    "documents": 135,
+    "with_figures": 135,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Debitam - Tax and Accounts": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Digita Accounts Production Advanced": {
+    "documents": 65,
+    "with_figures": 64,
+    "zero_figure": 1,
+    "quarantined": 0,
+    "figure_yield": 0.985
+   },
+   "Easy Digital Filing": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "FreeAgent": {
+    "documents": 38,
+    "with_figures": 37,
+    "zero_figure": 1,
+    "quarantined": 0,
+    "figure_yield": 0.974
+   },
+   "IRIS Accounts Production": {
+    "documents": 350,
+    "with_figures": 350,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "IRIS Elements Accounts Production": {
+    "documents": 7,
+    "with_figures": 7,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "PTP Accounts Production": {
+    "documents": 9,
+    "with_figures": 9,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production 21.0 - FRS102_2021": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production 23.0 - FRS102_2021": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production 23.0 - FRS102_2023": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production 24.0 - FRS102_2023": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production 24.0 - FRS102_2024": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production 25.0 - FRS102_2025": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production Advanced 2020 - FRS102_2019": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production Advanced 2021 - FRS102_2021": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production Advanced 2023 - FRS102_2023": {
+    "documents": 13,
+    "with_figures": 13,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production Advanced 2024 - FRS102_2024": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Sage Accounts Production Advanced 2025 - FRS102_2025": {
+    "documents": 3,
+    "with_figures": 3,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Silverfin": {
+    "documents": 16,
+    "with_figures": 15,
+    "zero_figure": 1,
+    "quarantined": 0,
+    "figure_yield": 0.938
+   },
+   "TVision DynamicsNAV Interface for Brookson Ltd": {
+    "documents": 10,
+    "with_figures": 10,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "Taxfiler": {
+    "documents": 152,
+    "with_figures": 152,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "TinyTax": {
+    "documents": 16,
+    "with_figures": 16,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "VT Final Accounts": {
+    "documents": 157,
+    "with_figures": 157,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "tax optimiser": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "undeclared": {
+    "documents": 197,
+    "with_figures": 192,
+    "zero_figure": 5,
+    "quarantined": 0,
+    "figure_yield": 0.975
+   },
+   "v2023.26.1 micro_entity_frs_105_v1_1_1 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2023.30.1 micro_entity_frs_105_v1_1_1 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.12.1 micro_entity_frs_105_v1_1_1 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.57.1 micro_entity_frs_105_v1_1_1 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.57.1 micro_entity_frs_105_v1_1_2 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.6.1 micro_entity_frs_105_v1_1_1 filing": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.62.2 micro_entity_frs_105_v1_1_2 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.67.2 micro_entity_frs_105_v1_1_2 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2024.8.1 micro_entity_frs_105_v1_1_1 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2025.17.1 micro_entity_frs_105_v1_1_2 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2025.19.1 micro_entity_frs_105_v1_1_2 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2025.82.1 limited_company_frs_102_section_1a_v1_1_3 companies_house": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2025.83.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2025.9.1 micro_entity_frs_105_v1_1_2 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.10.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 2,
+    "with_figures": 2,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.13.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.17.1 limited_company_frs_102_section_1a_v1_1_3 companies_house": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.3.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.39.1 limited_company_frs_102_section_1a_v1_1_4 companies_house": {
+    "documents": 1,
+    "with_figures": 0,
+    "zero_figure": 1,
+    "quarantined": 0,
+    "figure_yield": 0.0
+   },
+   "v2026.39.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.41.1 limited_company_frs_102_section_1a_v1_1_4 companies_house": {
+    "documents": 1,
+    "with_figures": 0,
+    "zero_figure": 1,
+    "quarantined": 0,
+    "figure_yield": 0.0
+   },
+   "v2026.41.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.45.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.47.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.6.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.7.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   },
+   "v2026.9.1 micro_entity_frs_105_v1_1_3 filing": {
+    "documents": 1,
+    "with_figures": 1,
+    "zero_figure": 0,
+    "quarantined": 0,
+    "figure_yield": 1.0
+   }
+  },
+  "by_classification_code": {
+   "62011": {
+    "companies": 23,
+    "concepts": {
+     "average_employees": {
+      "available": 20,
+      "unparseable_format": 3
+     },
+     "cash": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "unparseable_format": 3
+     },
+     "creditors_after_one_year": {
+      "available": 4,
+      "filed_without_concept": 16,
+      "unparseable_format": 3
+     },
+     "creditors_within_one_year": {
+      "available": 12,
+      "filed_without_concept": 8,
+      "unparseable_format": 3
+     },
+     "current_assets": {
+      "available": 19,
+      "filed_without_concept": 1,
+      "unparseable_format": 3
+     },
+     "debtors": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "unparseable_format": 3
+     },
+     "depreciation_amortisation": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "unparseable_format": 3
+     },
+     "equity": {
+      "available": 20,
+      "unparseable_format": 3
+     },
+     "fixed_assets": {
+      "available": 10,
+      "filed_without_concept": 10,
+      "unparseable_format": 3
+     },
+     "gross_profit": {
+      "filed_without_concept": 20,
+      "unparseable_format": 3
+     },
+     "net_assets": {
+      "available": 16,
+      "filed_without_concept": 4,
+      "unparseable_format": 3
+     },
+     "net_current_assets": {
+      "available": 19,
+      "filed_without_concept": 1,
+      "unparseable_format": 3
+     },
+     "operating_profit": {
+      "filed_without_concept": 20,
+      "unparseable_format": 3
+     },
+     "profit_before_tax": {
+      "filed_without_concept": 20,
+      "unparseable_format": 3
+     },
+     "profit_for_period": {
+      "available": 2,
+      "filed_without_concept": 18,
+      "unparseable_format": 3
+     },
+     "retained_earnings": {
+      "filed_without_concept": 20,
+      "unparseable_format": 3
+     },
+     "revenue": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "unparseable_format": 3
+     },
+     "share_capital": {
+      "filed_without_concept": 20,
+      "unparseable_format": 3
+     },
+     "staff_costs": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "unparseable_format": 3
+     },
+     "tax_charge": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "unparseable_format": 3
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 19,
+      "filed_without_concept": 1,
+      "unparseable_format": 3
+     }
+    }
+   },
+   "62012": {
+    "companies": 137,
+    "concepts": {
+     "average_employees": {
+      "available": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "cash": {
+      "available": 47,
+      "filed_without_concept": 72,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "creditors_after_one_year": {
+      "available": 37,
+      "filed_without_concept": 82,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "creditors_within_one_year": {
+      "available": 80,
+      "filed_without_concept": 39,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "current_assets": {
+      "available": 111,
+      "filed_without_concept": 8,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "debtors": {
+      "available": 41,
+      "filed_without_concept": 78,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "depreciation_amortisation": {
+      "available": 3,
+      "filed_without_concept": 116,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "equity": {
+      "available": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "fixed_assets": {
+      "available": 71,
+      "filed_without_concept": 48,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "gross_profit": {
+      "filed_without_concept": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "net_assets": {
+      "available": 104,
+      "filed_without_concept": 15,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "net_current_assets": {
+      "available": 114,
+      "filed_without_concept": 5,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "operating_profit": {
+      "filed_without_concept": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "profit_before_tax": {
+      "filed_without_concept": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "profit_for_period": {
+      "available": 9,
+      "filed_without_concept": 110,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "retained_earnings": {
+      "filed_without_concept": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "revenue": {
+      "available": 4,
+      "filed_without_concept": 115,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "share_capital": {
+      "filed_without_concept": 119,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "staff_costs": {
+      "available": 3,
+      "filed_without_concept": 116,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "tax_charge": {
+      "available": 4,
+      "filed_without_concept": 115,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 109,
+      "filed_without_concept": 10,
+      "parse_failed": 6,
+      "unparseable_format": 12
+     }
+    }
+   },
+   "62020": {
+    "companies": 315,
+    "concepts": {
+     "average_employees": {
+      "available": 282,
+      "filed_without_concept": 4,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "cash": {
+      "available": 76,
+      "filed_without_concept": 210,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "creditors_after_one_year": {
+      "available": 93,
+      "filed_without_concept": 193,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "creditors_within_one_year": {
+      "available": 178,
+      "filed_without_concept": 108,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "current_assets": {
+      "available": 267,
+      "filed_without_concept": 19,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "debtors": {
+      "available": 63,
+      "filed_without_concept": 223,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "depreciation_amortisation": {
+      "available": 5,
+      "filed_without_concept": 281,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "equity": {
+      "available": 281,
+      "filed_without_concept": 5,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "fixed_assets": {
+      "available": 168,
+      "filed_without_concept": 118,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "gross_profit": {
+      "available": 2,
+      "filed_without_concept": 284,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "net_assets": {
+      "available": 255,
+      "filed_without_concept": 31,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "net_current_assets": {
+      "available": 274,
+      "filed_without_concept": 12,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "operating_profit": {
+      "available": 2,
+      "filed_without_concept": 284,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "profit_before_tax": {
+      "available": 3,
+      "filed_without_concept": 283,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "profit_for_period": {
+      "available": 14,
+      "filed_without_concept": 272,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "retained_earnings": {
+      "filed_without_concept": 286,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "revenue": {
+      "available": 8,
+      "filed_without_concept": 278,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "share_capital": {
+      "filed_without_concept": 286,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "staff_costs": {
+      "available": 5,
+      "filed_without_concept": 281,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "tax_charge": {
+      "available": 7,
+      "filed_without_concept": 279,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 264,
+      "filed_without_concept": 22,
+      "parse_failed": 17,
+      "unparseable_format": 12
+     }
+    }
+   },
+   "62030": {
+    "companies": 14,
+    "concepts": {
+     "average_employees": {
+      "available": 13,
+      "unparseable_format": 1
+     },
+     "cash": {
+      "available": 5,
+      "filed_without_concept": 8,
+      "unparseable_format": 1
+     },
+     "creditors_after_one_year": {
+      "available": 5,
+      "filed_without_concept": 8,
+      "unparseable_format": 1
+     },
+     "creditors_within_one_year": {
+      "available": 9,
+      "filed_without_concept": 4,
+      "unparseable_format": 1
+     },
+     "current_assets": {
+      "available": 12,
+      "filed_without_concept": 1,
+      "unparseable_format": 1
+     },
+     "debtors": {
+      "available": 4,
+      "filed_without_concept": 9,
+      "unparseable_format": 1
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 13,
+      "unparseable_format": 1
+     },
+     "equity": {
+      "available": 13,
+      "unparseable_format": 1
+     },
+     "fixed_assets": {
+      "available": 11,
+      "filed_without_concept": 2,
+      "unparseable_format": 1
+     },
+     "gross_profit": {
+      "available": 1,
+      "filed_without_concept": 12,
+      "unparseable_format": 1
+     },
+     "net_assets": {
+      "available": 13,
+      "unparseable_format": 1
+     },
+     "net_current_assets": {
+      "available": 12,
+      "filed_without_concept": 1,
+      "unparseable_format": 1
+     },
+     "operating_profit": {
+      "available": 1,
+      "filed_without_concept": 12,
+      "unparseable_format": 1
+     },
+     "profit_before_tax": {
+      "available": 1,
+      "filed_without_concept": 12,
+      "unparseable_format": 1
+     },
+     "profit_for_period": {
+      "available": 1,
+      "filed_without_concept": 12,
+      "unparseable_format": 1
+     },
+     "retained_earnings": {
+      "filed_without_concept": 13,
+      "unparseable_format": 1
+     },
+     "revenue": {
+      "available": 1,
+      "filed_without_concept": 12,
+      "unparseable_format": 1
+     },
+     "share_capital": {
+      "filed_without_concept": 13,
+      "unparseable_format": 1
+     },
+     "staff_costs": {
+      "filed_without_concept": 13,
+      "unparseable_format": 1
+     },
+     "tax_charge": {
+      "filed_without_concept": 13,
+      "unparseable_format": 1
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 12,
+      "filed_without_concept": 1,
+      "unparseable_format": 1
+     }
+    }
+   },
+   "62090": {
+    "companies": 148,
+    "concepts": {
+     "average_employees": {
+      "available": 127,
+      "filed_without_concept": 1,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "cash": {
+      "available": 42,
+      "filed_without_concept": 86,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "creditors_after_one_year": {
+      "available": 46,
+      "filed_without_concept": 82,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "creditors_within_one_year": {
+      "available": 81,
+      "filed_without_concept": 47,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "current_assets": {
+      "available": 115,
+      "filed_without_concept": 13,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "debtors": {
+      "available": 36,
+      "filed_without_concept": 92,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "depreciation_amortisation": {
+      "available": 1,
+      "filed_without_concept": 127,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "equity": {
+      "available": 122,
+      "filed_without_concept": 6,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "fixed_assets": {
+      "available": 73,
+      "filed_without_concept": 55,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "gross_profit": {
+      "filed_without_concept": 128,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "net_assets": {
+      "available": 113,
+      "filed_without_concept": 15,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "net_current_assets": {
+      "available": 123,
+      "filed_without_concept": 5,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "operating_profit": {
+      "filed_without_concept": 128,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "profit_before_tax": {
+      "filed_without_concept": 128,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "profit_for_period": {
+      "available": 8,
+      "filed_without_concept": 120,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "retained_earnings": {
+      "filed_without_concept": 128,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "revenue": {
+      "available": 2,
+      "filed_without_concept": 126,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "share_capital": {
+      "filed_without_concept": 128,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "staff_costs": {
+      "available": 1,
+      "filed_without_concept": 127,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "tax_charge": {
+      "available": 1,
+      "filed_without_concept": 127,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 118,
+      "filed_without_concept": 10,
+      "parse_failed": 5,
+      "unparseable_format": 15
+     }
+    }
+   },
+   "71111": {
+    "companies": 58,
+    "concepts": {
+     "average_employees": {
+      "available": 51,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "cash": {
+      "available": 24,
+      "filed_without_concept": 27,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "creditors_after_one_year": {
+      "available": 10,
+      "filed_without_concept": 41,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "creditors_within_one_year": {
+      "available": 31,
+      "filed_without_concept": 20,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "current_assets": {
+      "available": 43,
+      "filed_without_concept": 8,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "debtors": {
+      "available": 20,
+      "filed_without_concept": 31,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 51,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "equity": {
+      "available": 51,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "fixed_assets": {
+      "available": 28,
+      "filed_without_concept": 23,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "gross_profit": {
+      "available": 1,
+      "filed_without_concept": 50,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "net_assets": {
+      "available": 46,
+      "filed_without_concept": 5,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "net_current_assets": {
+      "available": 50,
+      "filed_without_concept": 1,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "operating_profit": {
+      "available": 1,
+      "filed_without_concept": 50,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "profit_before_tax": {
+      "available": 1,
+      "filed_without_concept": 50,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "profit_for_period": {
+      "available": 1,
+      "filed_without_concept": 50,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "retained_earnings": {
+      "filed_without_concept": 51,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "revenue": {
+      "available": 1,
+      "filed_without_concept": 50,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "share_capital": {
+      "filed_without_concept": 51,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "staff_costs": {
+      "filed_without_concept": 51,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "tax_charge": {
+      "available": 1,
+      "filed_without_concept": 50,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 48,
+      "filed_without_concept": 3,
+      "parse_failed": 5,
+      "unparseable_format": 2
+     }
+    }
+   },
+   "71112": {
+    "companies": 15,
+    "concepts": {
+     "average_employees": {
+      "available": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "cash": {
+      "available": 7,
+      "filed_without_concept": 6,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "creditors_after_one_year": {
+      "available": 3,
+      "filed_without_concept": 10,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "creditors_within_one_year": {
+      "available": 6,
+      "filed_without_concept": 7,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "current_assets": {
+      "available": 12,
+      "filed_without_concept": 1,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "debtors": {
+      "available": 7,
+      "filed_without_concept": 6,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "equity": {
+      "available": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "fixed_assets": {
+      "available": 9,
+      "filed_without_concept": 4,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "gross_profit": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "net_assets": {
+      "available": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "net_current_assets": {
+      "available": 12,
+      "filed_without_concept": 1,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "operating_profit": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "profit_before_tax": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "profit_for_period": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "retained_earnings": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "revenue": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "share_capital": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "staff_costs": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "tax_charge": {
+      "filed_without_concept": 13,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 12,
+      "filed_without_concept": 1,
+      "parse_failed": 1,
+      "unparseable_format": 1
+     }
+    }
+   },
+   "71121": {
+    "companies": 25,
+    "concepts": {
+     "average_employees": {
+      "available": 19,
+      "filed_without_concept": 1,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "cash": {
+      "available": 7,
+      "filed_without_concept": 13,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "creditors_after_one_year": {
+      "available": 6,
+      "filed_without_concept": 14,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "creditors_within_one_year": {
+      "available": 12,
+      "filed_without_concept": 8,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "current_assets": {
+      "available": 18,
+      "filed_without_concept": 2,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "debtors": {
+      "available": 9,
+      "filed_without_concept": 11,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "equity": {
+      "available": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "fixed_assets": {
+      "available": 13,
+      "filed_without_concept": 7,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "gross_profit": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "net_assets": {
+      "available": 18,
+      "filed_without_concept": 2,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "net_current_assets": {
+      "available": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "operating_profit": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "profit_before_tax": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "profit_for_period": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "retained_earnings": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "revenue": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "share_capital": {
+      "available": 1,
+      "filed_without_concept": 19,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "staff_costs": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "tax_charge": {
+      "filed_without_concept": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 20,
+      "parse_failed": 4,
+      "unparseable_format": 1
+     }
+    }
+   },
+   "71122": {
+    "companies": 42,
+    "concepts": {
+     "average_employees": {
+      "available": 38,
+      "filed_without_concept": 1,
+      "parse_failed": 3
+     },
+     "cash": {
+      "available": 17,
+      "filed_without_concept": 22,
+      "parse_failed": 3
+     },
+     "creditors_after_one_year": {
+      "available": 10,
+      "filed_without_concept": 29,
+      "parse_failed": 3
+     },
+     "creditors_within_one_year": {
+      "available": 25,
+      "filed_without_concept": 14,
+      "parse_failed": 3
+     },
+     "current_assets": {
+      "available": 37,
+      "filed_without_concept": 2,
+      "parse_failed": 3
+     },
+     "debtors": {
+      "available": 16,
+      "filed_without_concept": 23,
+      "parse_failed": 3
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 39,
+      "parse_failed": 3
+     },
+     "equity": {
+      "available": 39,
+      "parse_failed": 3
+     },
+     "fixed_assets": {
+      "available": 22,
+      "filed_without_concept": 17,
+      "parse_failed": 3
+     },
+     "gross_profit": {
+      "filed_without_concept": 39,
+      "parse_failed": 3
+     },
+     "net_assets": {
+      "available": 35,
+      "filed_without_concept": 4,
+      "parse_failed": 3
+     },
+     "net_current_assets": {
+      "available": 37,
+      "filed_without_concept": 2,
+      "parse_failed": 3
+     },
+     "operating_profit": {
+      "filed_without_concept": 39,
+      "parse_failed": 3
+     },
+     "profit_before_tax": {
+      "available": 1,
+      "filed_without_concept": 38,
+      "parse_failed": 3
+     },
+     "profit_for_period": {
+      "available": 3,
+      "filed_without_concept": 36,
+      "parse_failed": 3
+     },
+     "retained_earnings": {
+      "available": 1,
+      "filed_without_concept": 38,
+      "parse_failed": 3
+     },
+     "revenue": {
+      "available": 1,
+      "filed_without_concept": 38,
+      "parse_failed": 3
+     },
+     "share_capital": {
+      "available": 1,
+      "filed_without_concept": 38,
+      "parse_failed": 3
+     },
+     "staff_costs": {
+      "available": 1,
+      "filed_without_concept": 38,
+      "parse_failed": 3
+     },
+     "tax_charge": {
+      "available": 1,
+      "filed_without_concept": 38,
+      "parse_failed": 3
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 36,
+      "filed_without_concept": 3,
+      "parse_failed": 3
+     }
+    }
+   },
+   "71129": {
+    "companies": 62,
+    "concepts": {
+     "average_employees": {
+      "available": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "cash": {
+      "available": 20,
+      "filed_without_concept": 33,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "creditors_after_one_year": {
+      "available": 14,
+      "filed_without_concept": 39,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "creditors_within_one_year": {
+      "available": 29,
+      "filed_without_concept": 24,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "current_assets": {
+      "available": 50,
+      "filed_without_concept": 3,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "debtors": {
+      "available": 20,
+      "filed_without_concept": 33,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "equity": {
+      "available": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "fixed_assets": {
+      "available": 31,
+      "filed_without_concept": 22,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "gross_profit": {
+      "filed_without_concept": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "net_assets": {
+      "available": 47,
+      "filed_without_concept": 6,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "net_current_assets": {
+      "available": 52,
+      "filed_without_concept": 1,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "operating_profit": {
+      "filed_without_concept": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "profit_before_tax": {
+      "available": 1,
+      "filed_without_concept": 52,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "profit_for_period": {
+      "available": 2,
+      "filed_without_concept": 51,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "retained_earnings": {
+      "filed_without_concept": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "revenue": {
+      "available": 1,
+      "filed_without_concept": 52,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "share_capital": {
+      "filed_without_concept": 53,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "staff_costs": {
+      "available": 1,
+      "filed_without_concept": 52,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "tax_charge": {
+      "available": 1,
+      "filed_without_concept": 52,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 48,
+      "filed_without_concept": 5,
+      "parse_failed": 6,
+      "unparseable_format": 3
+     }
+    }
+   },
+   "86101": {
+    "companies": 48,
+    "concepts": {
+     "average_employees": {
+      "available": 47,
+      "unparseable_format": 1
+     },
+     "cash": {
+      "available": 13,
+      "filed_without_concept": 34,
+      "unparseable_format": 1
+     },
+     "creditors_after_one_year": {
+      "available": 18,
+      "filed_without_concept": 29,
+      "unparseable_format": 1
+     },
+     "creditors_within_one_year": {
+      "available": 32,
+      "filed_without_concept": 15,
+      "unparseable_format": 1
+     },
+     "current_assets": {
+      "available": 43,
+      "filed_without_concept": 4,
+      "unparseable_format": 1
+     },
+     "debtors": {
+      "available": 10,
+      "filed_without_concept": 37,
+      "unparseable_format": 1
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "equity": {
+      "available": 46,
+      "filed_without_concept": 1,
+      "unparseable_format": 1
+     },
+     "fixed_assets": {
+      "available": 19,
+      "filed_without_concept": 28,
+      "unparseable_format": 1
+     },
+     "gross_profit": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "net_assets": {
+      "available": 45,
+      "filed_without_concept": 2,
+      "unparseable_format": 1
+     },
+     "net_current_assets": {
+      "available": 46,
+      "filed_without_concept": 1,
+      "unparseable_format": 1
+     },
+     "operating_profit": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "profit_before_tax": {
+      "available": 1,
+      "filed_without_concept": 46,
+      "unparseable_format": 1
+     },
+     "profit_for_period": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "retained_earnings": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "revenue": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "share_capital": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "staff_costs": {
+      "filed_without_concept": 47,
+      "unparseable_format": 1
+     },
+     "tax_charge": {
+      "available": 1,
+      "filed_without_concept": 46,
+      "unparseable_format": 1
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 44,
+      "filed_without_concept": 3,
+      "unparseable_format": 1
+     }
+    }
+   },
+   "86102": {
+    "companies": 11,
+    "concepts": {
+     "average_employees": {
+      "available": 11
+     },
+     "cash": {
+      "available": 3,
+      "filed_without_concept": 8
+     },
+     "creditors_after_one_year": {
+      "available": 6,
+      "filed_without_concept": 5
+     },
+     "creditors_within_one_year": {
+      "available": 7,
+      "filed_without_concept": 4
+     },
+     "current_assets": {
+      "available": 8,
+      "filed_without_concept": 3
+     },
+     "debtors": {
+      "available": 1,
+      "filed_without_concept": 10
+     },
+     "depreciation_amortisation": {
+      "filed_without_concept": 11
+     },
+     "equity": {
+      "available": 10,
+      "filed_without_concept": 1
+     },
+     "fixed_assets": {
+      "available": 6,
+      "filed_without_concept": 5
+     },
+     "gross_profit": {
+      "filed_without_concept": 11
+     },
+     "net_assets": {
+      "available": 10,
+      "filed_without_concept": 1
+     },
+     "net_current_assets": {
+      "available": 9,
+      "filed_without_concept": 2
+     },
+     "operating_profit": {
+      "filed_without_concept": 11
+     },
+     "profit_before_tax": {
+      "filed_without_concept": 11
+     },
+     "profit_for_period": {
+      "filed_without_concept": 11
+     },
+     "retained_earnings": {
+      "filed_without_concept": 11
+     },
+     "revenue": {
+      "filed_without_concept": 11
+     },
+     "share_capital": {
+      "filed_without_concept": 11
+     },
+     "staff_costs": {
+      "available": 1,
+      "filed_without_concept": 10
+     },
+     "tax_charge": {
+      "filed_without_concept": 11
+     },
+     "total_assets_less_current_liabilities": {
+      "available": 10,
+      "filed_without_concept": 1
+     }
+    }
+   }
+  }
+ }
+}
